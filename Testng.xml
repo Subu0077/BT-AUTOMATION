@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="BeeForce Suite">
+
+	<test name="All Classes">
+		<classes>
+			<class name="ExternalWorkForce.BeeForceProducts.WebOnboarding" />
+			<class name="ExternalWorkForce.BeeForceProducts.dataEntry" />
+			<class name="ExternalWorkForce.BeeForceProducts.Core" />
+			<class name="ExternalWorkForce.BeeForceProducts.SelfOnboarding" />
+		</classes>
+	</test>
+
+</suite>
